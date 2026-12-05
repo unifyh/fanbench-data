@@ -101,6 +101,10 @@
       "en": "Sudkoo",
       "zh-Hans": "Sudkoo"
     },
+    "taitan": {
+      "en": "Taitan",
+      "zh-Hans": "钛钽"
+    },
     "thermalright": {
       "en": "Thermalright",
       "zh-Hans": "利民"
@@ -333,6 +337,10 @@
     "ep048": {
       "number": 48,
       "url": "https://www.bilibili.com/video/BV1mp1WzyEag/"
+    },
+    "ep049": {
+      "number": 49,
+      "url": "https://www.bilibili.com/video/BV1df18zVEE8/"
     }
   }
 }

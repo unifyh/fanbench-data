@@ -1,0 +1,36 @@
+{
+  "id": "taitan-mute",
+  "brand": "taitan",
+  "model": {
+    "en": "MUTE",
+    "zh-Hans": "MUTE 影刃"
+  },
+  "sizeMm": 120,
+  "thicknessMm": 25,
+  "dedicatedReviewUrl": "https://www.bilibili.com/video/BV1df18zVEE8/",
+  "comparisonResultId": "baseline",
+  "results": [
+    {
+      "id": "baseline",
+      "sources": [
+        {
+          "episodeId": "ep049"
+        }
+      ],
+      "measurements": {
+        "case": {
+          "airflowCfm": 47.6,
+          "rpm": 1831
+        },
+        "heatsink": {
+          "airflowCfm": 42.53,
+          "rpm": 1815
+        },
+        "radiator": {
+          "airflowCfm": 32.97,
+          "rpm": 1862
+        }
+      }
+    }
+  ]
+}
