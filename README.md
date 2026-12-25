@@ -95,7 +95,9 @@ The Firefox suite checks PNG rendering and native clipboard writes. The paste ro
 
 The site is hosted on [GitHub Pages](https://unifyh.github.io/fanbench-data/) from this public repository, using the free default GitHub Pages domain.
 
-Deployments are manual: in **Actions → Deploy to GitHub Pages → Run workflow**, select `main`. GitHub Pages uses **GitHub Actions** as its source. Pushes and pull request merges do not deploy automatically.
+GitHub Actions runs the tests and builds the site on pull requests targeting `main`. Every push to `main`, including a merged pull request, automatically deploys to GitHub Pages after the tests and build pass.
+
+To redeploy manually, open **Actions → Deploy to GitHub Pages → Run workflow** and select `main`.
 
 Default base path: `/fanbench-data/`. Override `BASE_PATH=/` when building for a root/custom-domain deployment. All runtime assets are served from the same host; the same `dist` build can be served by any static host using the matching base path. Mainland China availability is best effort and has not been independently verified.
 
