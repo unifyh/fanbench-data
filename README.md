@@ -16,6 +16,7 @@ An unofficial archive of test data published by **风向标 FanBench**, with PC 
 
 ## Episode coverage
 
+- [FanBench - 050 | 九州风神 FT12 V2 SE 性能测试报告](https://www.bilibili.com/video/BV17nS4z7EJw/)
 - [FanBench - 049 | 钛钽 MUTE 影刃 性能测试报告](https://www.bilibili.com/video/BV1df18zVEE8/)
 - [FanBench - 048 | 银昕 Q120 汉堡 性能测试报告](https://www.bilibili.com/video/BV1mp1WzyEag/)
 - [FanBench - 047 | 台达 AFB1212HJ 性能测试报告](https://www.bilibili.com/video/BV1FDyWzaEFD/)

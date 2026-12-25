@@ -1,0 +1,35 @@
+{
+  "id": "deepcool-ft12-v2-se",
+  "brand": "deepcool",
+  "model": {
+    "en": "FT12 V2 SE"
+  },
+  "sizeMm": 120,
+  "thicknessMm": 25,
+  "dedicatedReviewUrl": "https://www.bilibili.com/video/BV17nS4z7EJw/",
+  "comparisonResultId": "baseline",
+  "results": [
+    {
+      "id": "baseline",
+      "sources": [
+        {
+          "episodeId": "ep050"
+        }
+      ],
+      "measurements": {
+        "case": {
+          "airflowCfm": 42.79,
+          "rpm": 1700
+        },
+        "heatsink": {
+          "airflowCfm": 44.02,
+          "rpm": 1970
+        },
+        "radiator": {
+          "airflowCfm": 31.34,
+          "rpm": 1924
+        }
+      }
+    }
+  ]
+}
